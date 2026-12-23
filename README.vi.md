@@ -3,11 +3,12 @@
 > Bản tiếng Anh đầy đủ (chuẩn GitHub portfolio): **[README.md](README.md)**
 
 ## Giới thiệu
-**ThermoGuard-328** là đồ án cuối kỳ môn *EE083IU Micro-processing Systems* (Nhóm 07, Đại học Quốc tế – ĐHQG TP.HCM), xây dựng hệ thống điều khiển quạt làm mát thích ứng nhiệt độ hoàn toàn bằng **C bare-metal trên vi điều khiển ATmega328P (16 MHz)** (không dùng thư viện Arduino).
+**ThermoGuard-328** là dự án môn *EE083IU Micro-processing Systems* thực hiện bởi **Lương Khúc Khoa Nguyên** & **Đậu Ngọc Đức**, xây dựng hệ thống điều khiển quạt làm mát thích ứng nhiệt độ hoàn toàn bằng **C bare-metal trên vi điều khiển ATmega328P (16 MHz)** (không dùng thư viện Arduino).
 
-Repository bao gồm:
+Repository tập trung vào:
+- **Cuốn Simulation Manual (PDF)** trong `Group07_ATmega328P/Manual/`.
 - **8 mạch hoàn chỉnh** (`B01` → `B05`, `A01` → `A03`) kèm mã nguồn, file `.hex` đã kiểm thử, mạch mô phỏng SimulIDE `.sim1`, ảnh kết quả và log `simavr`.
-- **Tài liệu PDF Simulation Manual** và **Slide thuyết trình** trong `Group07_ATmega328P/`.
+- **Ảnh & video mạch hàn thật** trong `media/` và `assets/hardware_prototype.jpg`.
 - **Script Python demo** trong `demo/` để log UART CSV thời gian thực hoặc mô phỏng thuật toán điều khiển không cần mạch.
 - **Tài liệu kỹ thuật & kịch bản quay demo** trong `docs/` (`HARDWARE.md`, `ARCHITECTURE.md`, `DEMO_GUIDE.md`).
 

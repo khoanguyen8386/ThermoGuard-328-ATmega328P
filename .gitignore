@@ -16,8 +16,9 @@ Group07_ATmega328P/Support/Automatic_tests/harness
 Group07_ATmega328P/Support/Automatic_tests/test_b04
 Group07_ATmega328P/Support/Automatic_tests/log/
 
-# Local archive & draft presentation generation files (excluded for a clean repo)
+# Local archive, slides & draft presentation generation files (excluded for a clean repo)
 Group07_ATmega328P.zip
+Group07_ATmega328P/Slides/
 build_academic_10slides.py
 build_kawaii_10slides.py
 build_modern_canva_10slides.py

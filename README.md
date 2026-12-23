@@ -6,13 +6,12 @@
 [![Tests](https://img.shields.io/badge/Verification-46%2F46%20SimulIDE%20%7C%2077%2F77%20simavr-brightgreen?style=flat-square)](#verification--test-results)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
-> **Group 07 Final Project** — *EE083IU Micro-processing Systems*  
-> International University, Vietnam National University – Ho Chi Minh City (VNU-HCM)  
-> Instructor: **Dr. Nguyen Tan Nhu** · Semester I, 2026–2027
+> **EE083IU Micro-processing Systems Project** — International University, VNU-HCM  
+> Authors: **Lương Khúc Khoa Nguyên** & **Đậu Ngọc Đức**
 
 **ThermoGuard-328** is a temperature-adaptive DC fan controller built directly on bare-metal **ATmega328P** registers (no Arduino core). It combines an NTC thermistor, proportional PWM fan control, latched over-temperature alarm, non-volatile EEPROM event logging, real-time UART CSV telemetry, interactive serial commands, and hardware watchdog recovery.
 
-The repository includes **8 complete, progressively designed ATmega328P circuits** (from basic GPIO/ASM to the full ThermoGuard-328 capstone), pre-built HEX firmware, SimulIDE schematics, automated `simavr` test harnesses, a full PDF simulation manual, presentation slides, and real hardware demonstration assets.
+The repository focuses on the **complete ATmega328P simulation manual (PDF)**, **8 verified circuit builds** (from basic GPIO/ASM to the full ThermoGuard-328 capstone), pre-built HEX firmware, SimulIDE schematics, automated `simavr` test harnesses, Python demo tools, and real soldered hardware photos/video.
 
 ---
 
@@ -170,10 +169,9 @@ sh Group07_ATmega328P/Support/Automatic_tests/run_tests.sh
 
 ---
 
-## Documentation & Deliverables
+## Documentation & Book
 
 - **[Full Simulation Manual (PDF)](Group07_ATmega328P/Manual/Group07_ATmega328P_Simulation_Manual_EEEEIU24001_ThaiLyAn.pdf)** — Complete manual covering theory, wiring, source code, and test verification for all 8 circuits.
-- **[Presentation Slides (PDF)](Group07_ATmega328P/Slides/Group07_ATmega328P_Slides_EEEEIU24001_ThaiLyAn.pdf)** · **[PPTX](Group07_ATmega328P/Slides/Group07_ATmega328P_Slides.pptx)**
 - **[Hardware Guide & BOM](docs/HARDWARE.md)** — Component list, wiring notes, soldered PCB checklist.
 - **[System Architecture](docs/ARCHITECTURE.md)** — Control law, FSM, EEPROM map, and memory usage.
 - **[Live Demo & Video Script](docs/DEMO_GUIDE.md)** — Step-by-step script for demonstrating the real soldered circuit.
@@ -181,16 +179,10 @@ sh Group07_ATmega328P/Support/Automatic_tests/run_tests.sh
 
 ---
 
-## Team — Group 07
+## Authors
 
-| Member | Student ID | Role |
-| --- | --- | --- |
-| **Thái Lý An** | `EEEEIU24001` | Group Leader |
-| **Mateo Fabián Mantese Masegosa** | `EE26EX010` | Member |
-| **Lương Khúc Khoa Nguyên** | `ITITIU24039` | Member |
-| **Nguyễn Tư An** | `EEACIU24003` | Member |
-| **Nguyễn Trần Minh Thiên** | `EEACIU24106` | Member |
-| **Nguyễn Huyền Đồng** | `EEACIU24023` | Member |
+- **Lương Khúc Khoa Nguyên**
+- **Đậu Ngọc Đức**
 
 ---
 
