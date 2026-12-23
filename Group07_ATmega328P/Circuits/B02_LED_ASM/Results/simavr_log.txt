@@ -1,0 +1,13 @@
+Loaded 88 bytes from HEX
+LCD: 37uS is 592 cycles for your AVR
+LCD: 1uS is 16 cycles for your AVR
+  status LEDs 0x01 (green) for  999 ms
+  status LEDs 0x02 (yellow) for  500 ms
+  status LEDs 0x04 (red) for 1000 ms
+  status LEDs 0x01 (green) for 1000 ms
+  status LEDs 0x02 (yellow) for  500 ms
+  status LEDs 0x04 (red) for 1000 ms
+  heartbeat toggles: 21, mean interval 250.0 ms
+  [PASS] sequence green 1000 ms -> yellow 500 ms -> red 1000 ms (+/-2 ms)
+  [PASS] heartbeat toggles every 250 ms
+RESULT B01: 2/2 checks passed

@@ -1,0 +1,7 @@
+﻿Test,Input or action,Expected result,Observed result,Verdict,Evidence
+A01-T1,"NTC at 25 °C, POT in the middle",T = 25.0 ± 0.2 °C; POT about 2.5 V; a new line about every 0.6 s,adc=0511 R=9980ohm T=25.1C; POT adc=0511 V=2495mV,PASS,A01-T1_25C.png
+A01-T2,"NTC at 0, 50 and 100 °C",Error at most 0.2 °C,0.1 / 50.0 / 100.2 °C (adc 759 / 296 / 90),PASS,"A01-T2_000C.png, A01-T2_050C.png, A01-T2_100C.png"
+A01-T3,"POT at the GND end, then at the +5 V end",adc 0 and 1023 (±1),adc=0000 V=0000mV; adc=1022 V=4990mV,PASS,"A01-T2_000C.png, A01-T2_100C.png"
+A01-T4,NTC open: A01_Temperature_NTC_open.sim1,"SENSOR OPEN, no temperature",adc=1022 SENSOR OPEN,PASS,A01-T4_open.png
+A01-T5,NTC shorted: A01_Temperature_NTC_short.sim1,"SENSOR SHORT, no temperature",adc=0000 SENSOR SHORT,PASS,A01-T5_short.png
+A01-T6,Ten temperatures from 0 to 100 °C (simavr),Error at most 0.2 °C,"Largest error 0.2 °C, at 100 °C",PASS,simavr_log.txt

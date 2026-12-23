@@ -1,0 +1,16 @@
+B04-C1   power-up shows 00                              expect 00  shown 00  PASS
+B04-C2   UP once -> 01                                  expect 01  shown 01  PASS
+B04-C3   UP 9 more -> 10 (carry into tens)              expect 10  shown 10  PASS
+B04-C4   DOWN 10 times -> 00                            expect 00  shown 00  PASS
+B04-C5   DOWN at 00 wraps -> 99                         expect 99  shown 99  PASS
+B04-C6   UP at 99 wraps -> 00                           expect 00  shown 00  PASS
+B04-C7   UP held 1 s counts once -> 01                  expect 01  shown 01  PASS
+B04-C8   bouncy UP press counts once -> 02              expect 02  shown 02  PASS
+B04-C9   RESET from 07 -> 00                            expect 00  shown 00  PASS
+B04-C10  10 ms glitch on UP is ignored -> 00            expect 00  shown 00  PASS
+B04-C14  UP x100 shows 01..99, 00 in order              bad=0 PASS
+TIMING  tens-digit ON time 5.000..5.050 ms, period 10.000..10.050 ms (99.5 Hz)
+B04-C11  digit ON ~5 ms, frame ~10 ms                   PASS
+B04-C12  never both digits ON together                  samples=0 PASS
+B04-C13  PD0/PD1 (UART) never set as outputs            PASS
+RESULT  14 checks, 0 failed

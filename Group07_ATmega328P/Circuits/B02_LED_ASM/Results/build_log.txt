@@ -1,0 +1,22 @@
+avra 1.4.x
+mkdir -p build
+cp main.asm build/B02_LED_ASM.asm
+cd build && avra B02_LED_ASM.asm
+/usr/share/avra/m328Pdef.inc(44) : PRAGMA PARTINC directive currently ignored
+/usr/share/avra/m328Pdef.inc(48) : PRAGMA AVRPART directive currently ignored
+/usr/share/avra/m328Pdef.inc(53) : PRAGMA AVRPART directive currently ignored
+/usr/share/avra/m328Pdef.inc(926) : PRAGMA AVRPART directive currently ignored
+/usr/share/avra/m328Pdef.inc(927) : PRAGMA AVRPART directive currently ignored
+/usr/share/avra/m328Pdef.inc(928) : PRAGMA AVRPART directive currently ignored
+/usr/share/avra/m328Pdef.inc(929) : PRAGMA AVRPART directive currently ignored
+AVRA: advanced AVR macro assembler (version 1.4.2)
+Pass 1...
+Pass 2...
+done
+
+
+Assembly complete with no errors.
+Segment usage:
+   Code      :        44 words (88 bytes)
+   Data      :         0 bytes
+   EEPROM    :         0 bytes

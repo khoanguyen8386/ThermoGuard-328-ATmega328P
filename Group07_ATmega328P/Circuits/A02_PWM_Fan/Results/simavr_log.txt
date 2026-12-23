@@ -1,0 +1,18 @@
+Loaded 900 bytes from HEX
+LCD: 37uS is 592 cycles for your AVR
+LCD: 1uS is 16 cycles for your AVR
+  pot step                     LCD[                |                ] PORTB=0x00 PD6 duty=  0.0% f=    0.0Hz  UART: pot adc=   0  duty=  0%  OCR0A=  0
+  [PASS] PD6 duty 0.0% ~ 0% (+/-1.5)
+  pot step                     LCD[                |                ] PORTB=0x00 PD6 duty= 25.4% f=  976.6Hz  UART: pot adc= 255  duty= 25%  OCR0A= 64
+  [PASS] PD6 duty 25.4% ~ 25% (+/-1.5)
+  [PASS] PWM frequency 976.6 Hz ~ 976.6 Hz
+  pot step                     LCD[                |                ] PORTB=0x00 PD6 duty= 50.4% f=  976.6Hz  UART: pot adc= 511  duty= 50%  OCR0A=128
+  [PASS] PD6 duty 50.4% ~ 50% (+/-1.5)
+  [PASS] PWM frequency 976.6 Hz ~ 976.6 Hz
+  pot step                     LCD[                |                ] PORTB=0x00 PD6 duty= 75.0% f=  976.5Hz  UART: pot adc= 767  duty= 75%  OCR0A=191
+  [PASS] PD6 duty 75.0% ~ 75% (+/-1.5)
+  [PASS] PWM frequency 976.5 Hz ~ 976.6 Hz
+  pot step                     LCD[                |                ] PORTB=0x00 PD6 duty=100.0% (registers) f=    0.0Hz  UART: pot adc=1023  
+  [PASS] PD6 duty 100.0% ~ 100% (+/-1.5)
+  [PASS] OCR0A = 255 and COM0A1:0 = 2: constant high (datasheet)
+RESULT A02: 9/9 checks passed

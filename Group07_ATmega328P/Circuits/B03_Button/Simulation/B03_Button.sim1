@@ -1,0 +1,121 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="mega328-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="ATmega328P" idLabPos="0,124" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Auto_Load="true" Program="../Firmware/B03_Button.hex" saveEepr="false" Logic_Symbol="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Fixed Voltage" CircId="+5V_VCC" mainComp="false" Show_id="true" Show_Val="true" Pos="-72,56" rotation="0" hflip="1" vflip="1" label="+5 V" idLabPos="-30,12" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Ground" CircId="GND_8" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,80" rotation="0" hflip="1" vflip="1" label="GND_8" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="T_GND22" mainComp="false" Show_id="false" Show_Val="false" Pos="56,56" rotation="0" hflip="-1" vflip="1" label="T_GND22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" />
+
+<item itemtype="Tunnel" CircId="T_AVCC" mainComp="false" Show_id="false" Show_Val="false" Pos="56,72" rotation="0" hflip="-1" vflip="1" label="T_AVCC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="+5V" />
+
+<item itemtype="Node" CircId="Node-1" mainComp="false" Pos="48,72" />
+
+<item itemtype="Fixed Voltage" CircId="+5V_AVCC" mainComp="false" Show_id="true" Show_Val="true" Pos="150,-120" rotation="0" hflip="1" vflip="1" label="+5 V" idLabPos="-30,12" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Tunnel" CircId="T_5V_SRC" mainComp="false" Show_id="false" Show_Val="false" Pos="190,-120" rotation="0" hflip="-1" vflip="1" label="T_5V_SRC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="+5V" />
+
+<item itemtype="Ground" CircId="GND_T" mainComp="false" Show_id="false" Show_Val="false" Pos="166,-80" rotation="0" hflip="1" vflip="1" label="GND_T" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="T_GND_SRC" mainComp="false" Show_id="false" Show_Val="false" Pos="190,-96" rotation="0" hflip="-1" vflip="1" label="T_GND_SRC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" />
+
+<item itemtype="Push" CircId="BTN1" mainComp="false" Show_id="true" Show_Val="false" Pos="-120,0" rotation="0" hflip="1" vflip="1" label="BTN1 (PD2)" idLabPos="-24,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Key="" />
+
+<item itemtype="Push" CircId="BTN2" mainComp="false" Show_id="true" Show_Val="false" Pos="-120,40" rotation="0" hflip="1" vflip="1" label="BTN2 (PD3)" idLabPos="-24,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Key="" />
+
+<item itemtype="Node" CircId="Node-2" mainComp="false" Pos="-152,40" />
+
+<item itemtype="Ground" CircId="GND_BTN" mainComp="false" Show_id="false" Show_Val="false" Pos="-152,72" rotation="0" hflip="1" vflip="1" label="GND_BTN" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Push" CircId="BTN3" mainComp="false" Show_id="true" Show_Val="false" Pos="160,200" rotation="90" hflip="1" vflip="1" label="BTN3 (PB4)" idLabPos="10,-6" labelrot="-90" valLabPos="-16,20" valLabRot="-90" Norm_Close="false" Key="" />
+
+<item itemtype="Ground" CircId="GND_BTN3" mainComp="false" Show_id="false" Show_Val="false" Pos="160,248" rotation="0" hflip="1" vflip="1" label="GND_BTN3" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Resistor" CircId="R_G" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-16,176" rotation="90" hflip="1" vflip="1" label="R_G" idLabPos="-16,-24" labelrot="-90" valLabPos="-4,-8" valLabRot="-90" Resistance="330 Ω" />
+
+<item itemtype="Led" CircId="LED_G" mainComp="false" Show_id="true" Show_Val="false" Pos="-16,224" rotation="90" hflip="1" vflip="1" label="GREEN" idLabPos="10,-6" labelrot="-90" valLabPos="-16,20" valLabRot="-90" Color="Green" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="GND_G" mainComp="false" Show_id="false" Show_Val="false" Pos="-16,272" rotation="0" hflip="1" vflip="1" label="GND_G" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Resistor" CircId="R_Y" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="40,176" rotation="90" hflip="1" vflip="1" label="R_Y" idLabPos="-16,-24" labelrot="-90" valLabPos="-4,-8" valLabRot="-90" Resistance="330 Ω" />
+
+<item itemtype="Led" CircId="LED_Y" mainComp="false" Show_id="true" Show_Val="false" Pos="40,224" rotation="90" hflip="1" vflip="1" label="YELLOW" idLabPos="10,-6" labelrot="-90" valLabPos="-16,20" valLabRot="-90" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="GND_Y" mainComp="false" Show_id="false" Show_Val="false" Pos="40,272" rotation="0" hflip="1" vflip="1" label="GND_Y" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Resistor" CircId="R_R" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="96,176" rotation="90" hflip="1" vflip="1" label="R_R" idLabPos="-16,-24" labelrot="-90" valLabPos="-4,-8" valLabRot="-90" Resistance="330 Ω" />
+
+<item itemtype="Led" CircId="LED_R" mainComp="false" Show_id="true" Show_Val="false" Pos="96,224" rotation="90" hflip="1" vflip="1" label="RED" idLabPos="10,-6" labelrot="-90" valLabPos="-16,20" valLabRot="-90" Color="Red" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="GND_R" mainComp="false" Show_id="false" Show_Val="false" Pos="96,272" rotation="0" hflip="1" vflip="1" label="GND_R" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Resistor" CircId="R_HB" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="232,176" rotation="90" hflip="1" vflip="1" label="R_HB" idLabPos="-16,-24" labelrot="-90" valLabPos="-4,-8" valLabRot="-90" Resistance="330 Ω" />
+
+<item itemtype="Led" CircId="LED_HB" mainComp="false" Show_id="true" Show_Val="false" Pos="232,224" rotation="90" hflip="1" vflip="1" label="HEARTBEAT" idLabPos="10,-6" labelrot="-90" valLabPos="-16,20" valLabRot="-90" Color="Blue" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="GND_HB" mainComp="false" Show_id="false" Show_Val="false" Pos="232,272" rotation="0" hflip="1" vflip="1" label="GND_HB" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="TextComponent" CircId="Title" mainComp="false" Show_id="false" Show_Val="false" Pos="-160,-170" rotation="0" hflip="1" vflip="1" label="Title" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="11 _px" Fixed_Width="false" Text="Group 7 - B03_Button - polling, INT0 and pin-change interrupt" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="+5V_VCC-outnod" endpinid="mega328-1-VCC" pointList="-56,56,-8,56" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="mega328-1-GND1" endpinid="GND_8-Gnd" pointList="-8,64,-40,64" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="mega328-1-GND2" endpinid="T_GND22-pin" pointList="40,56,56,56" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="mega328-1-PORTV0" endpinid="Node-1-0" pointList="40,72,48,72" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="Node-1-1" endpinid="T_AVCC-pin" pointList="48,72,56,72" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="mega328-1-PORTV1" endpinid="Node-1-2" pointList="40,64,48,64,48,72" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="+5V_AVCC-outnod" endpinid="T_5V_SRC-pin" pointList="166,-120,190,-120" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="GND_T-Gnd" endpinid="T_GND_SRC-pin" pointList="166,-96,166,-96,190,-96" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="mega328-1-PORTD2" endpinid="BTN1-switch0pinN" pointList="-8,32,-24,32,-24,0,-104,0" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="mega328-1-PORTD3" endpinid="BTN2-switch0pinN" pointList="-8,40,-104,40" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="BTN1-pinP0" endpinid="Node-2-0" pointList="-136,0,-152,0,-152,40" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="BTN2-pinP0" endpinid="Node-2-1" pointList="-136,40,-152,40" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="Node-2-2" endpinid="GND_BTN-Gnd" pointList="-152,40,-152,56" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="mega328-1-PORTB4" endpinid="BTN3-pinP0" pointList="40,88,160,88,160,184" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="BTN3-switch0pinN" endpinid="GND_BTN3-Gnd" pointList="160,216,160,232" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="mega328-1-PORTB0" endpinid="R_G-lPin" pointList="-8,112,-16,112,-16,160" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="R_G-rPin" endpinid="LED_G-lPin" pointList="-16,192,-16,208" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="LED_G-rPin" endpinid="GND_G-Gnd" pointList="-16,240,-16,256" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="mega328-1-PORTB1" endpinid="R_Y-lPin" pointList="40,112,56,112,56,144,40,144,40,160" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="R_Y-rPin" endpinid="LED_Y-lPin" pointList="40,192,40,208" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="LED_Y-rPin" endpinid="GND_Y-Gnd" pointList="40,240,40,256" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="mega328-1-PORTB2" endpinid="R_R-lPin" pointList="40,104,72,104,72,136,96,136,96,160" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="R_R-rPin" endpinid="LED_R-lPin" pointList="96,192,96,208" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="LED_R-rPin" endpinid="GND_R-Gnd" pointList="96,240,96,256" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="mega328-1-PORTB5" endpinid="R_HB-lPin" pointList="40,80,232,80,232,160" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="R_HB-rPin" endpinid="LED_HB-lPin" pointList="232,192,232,208" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="LED_HB-rPin" endpinid="GND_HB-Gnd" pointList="232,240,232,256" />
+
+<item itemtype="Probe" CircId="P_BTN1" mainComp="false" Show_id="false" Show_Val="true" Pos="-64,-16" rotation="-45" hflip="1" vflip="1" label="P_BTN1" idLabPos="16,-16" labelrot="45" valLabPos="16,0" valLabRot="45" ShowVolt="true" Threshold="2.5 V" />
+
+<item itemtype="Probe" CircId="P_BTN2" mainComp="false" Show_id="false" Show_Val="true" Pos="-64,24" rotation="-45" hflip="1" vflip="1" label="P_BTN2" idLabPos="16,-16" labelrot="45" valLabPos="16,0" valLabRot="45" ShowVolt="true" Threshold="2.5 V" />
+
+<item itemtype="Probe" CircId="P_BTN3" mainComp="false" Show_id="false" Show_Val="true" Pos="176,114" rotation="-45" hflip="1" vflip="1" label="P_BTN3" idLabPos="16,-16" labelrot="45" valLabPos="16,0" valLabRot="45" ShowVolt="true" Threshold="2.5 V" />
+
+</circuit>

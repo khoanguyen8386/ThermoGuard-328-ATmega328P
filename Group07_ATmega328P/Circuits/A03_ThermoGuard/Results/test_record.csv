@@ -1,0 +1,15 @@
+﻿Test,Input or action,Expected result,Observed result,Verdict,Evidence
+A03-T1,"Start at 25 °C, blank EEPROM; pause at about 1 s","Splash screen, reset cause and stored values on the terminal","ThermoGuard-328 / Tmax --.- Al: 0; # stored Tmax=--.- C, alarms=0",PASS,A03-T01_splash.png
+A03-T2,"Resume at 25 °C, setpoint 30.0 °C","NORM, fan 0 %, green LED",T: 25.1C S:30.0C / AUTO F: 0% NORM; green on,PASS,A03-T02_normal_25C.png
+A03-T3,NTC at 32 °C,"WARN, fan 44 %, yellow LED",T: 32.1C / AUTO F: 44% WARN; 976.6 Hz; yellow on,PASS,A03-T03_warn_32C.png
+A03-T4,NTC at 36 °C,"ALRM, fan 100 %, red blinking, event on the terminal",# EVENT ALARM T=36.0 count=1; AUTO F:100% ALRM; red blinking,PASS,A03-T04_alarm_36C.png
+A03-T5,Press ACK,"ACK shown, red steady, fan stays at 100 %",# EVENT ACK; AUTO F:100% ACK; red steady,PASS,A03-T05_ack.png
+A03-T6,Cool to 28 °C,"Alarm cleared, NORM, fan 0 %",# EVENT ALARM CLEARED; AUTO F: 0% NORM,PASS,A03-T06_cleared.png
+A03-T7,Press MODE with the pot in the middle; press again,"MANUAL, duty follows the pot (50 %), setpoint frozen; then AUTO","# EVENT MODE=MANUAL; MAN F: 50%, S:30.0C",PASS,A03-T07_manual.png
+A03-T8,"36 °C, then 28 °C without ACK; then type a",Alarm stays latched until it is acknowledged,"ALRM at 28 °C; after a: # EVENT ACK, # EVENT ALARM CLEARED",PASS,"A03-T08_latched.png, A03-T08_serial_ack.png"
+A03-T9,30.5 → 29.5 → 28.8 °C (simavr),33 % → 30 % (still on) → 0 %,F: 33% → F: 30% → F: 0%,PASS,simavr_log.txt
+A03-T10,Open the NTC circuit; short it (simavr),"SENSOR OPEN / SENSOR SHORT, fan 100 %, FLT","SENSOR OPEN / AUTO F:100% FLT; short: SENSOR SHORT, F:100%, OCR0A=255",PASS,A03-T10_sensor_open.png; simavr_log.txt
+A03-T11,"Type ?, then s","Command list, then stored values","# cmds: s=status m=mode …; # stored Tmax=36.0 C, alarms=2",PASS,A03-T11_commands.png
+A03-T12,Type h (hang test),Watchdog reset after about 1 s; stored values kept,"# reset cause: WATCHDOG; # stored Tmax=36.0 C, alarms=2",PASS,A03-T12_watchdog.png
+A03-T13,Stop and restart the simulation; then type c,Stored values survive; c clears them,Tmax 36.0 Al: 2 after restart; # stats cleared,PASS,"A03-T13_eeprom.png, A03-T13_clear.png"
+A03-T14,Type x (not a command),"Ignored: no output, state unchanged","No reply; the log continues with 25.1,30.0,0,AUTO,NORM",PASS,A03-T14_unknown.png

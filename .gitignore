@@ -1,0 +1,51 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# AVR build artifacts (pre-built tested HEX files live in Firmware/)
+**/Source/build/
+*.elf
+*.o
+*.map
+*.lss
+*.eep
+Group07_ATmega328P/Support/Automatic_tests/harness
+Group07_ATmega328P/Support/Automatic_tests/test_b04
+Group07_ATmega328P/Support/Automatic_tests/log/
+
+# Local archive & draft presentation generation files (excluded for a clean repo)
+Group07_ATmega328P.zip
+build_academic_10slides.py
+build_kawaii_10slides.py
+build_modern_canva_10slides.py
+build_presentation.py
+extract_assets.py
+generate_glossy_plates.py
+prepare_kawaii_assets.py
+restyle_15slides_glossy.py
+assets_glossy/
+assets_kawaii/
+assets/preview/
+preview_15slides_glossy/
+preview_15slides_glossy_iu/
+preview_canva_modern/
+Group07_ATmega328P_ModernGlossy_15Slides.pdf
+Group07_ATmega328P_ModernGlossy_15Slides.pptx
+Group07_ATmega328P_ModernGlossy_IU_15Slides.pdf
+Group07_ATmega328P_ModernGlossy_IU_15Slides.pptx
+Group7_ThermoGuard328_AcademicPolished_10Slides.pptx
+Group7_ThermoGuard328_CanvaModern_10Slides.pptx
+Group7_ThermoGuard328_Kawaii_10Slides.pptx
+Group7_ThermoGuard328_Presentation.pptx
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~

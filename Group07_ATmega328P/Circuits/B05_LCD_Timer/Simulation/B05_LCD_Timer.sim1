@@ -1,0 +1,107 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="mega328-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="ATmega328P" idLabPos="0,124" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Auto_Load="true" Program="../Firmware/B05_LCD_Timer.hex" saveEepr="false" Logic_Symbol="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Fixed Voltage" CircId="+5V_VCC" mainComp="false" Show_id="true" Show_Val="true" Pos="-72,56" rotation="0" hflip="1" vflip="1" label="+5 V" idLabPos="-30,12" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Ground" CircId="GND_8" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,80" rotation="0" hflip="1" vflip="1" label="GND_8" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="T_GND22" mainComp="false" Show_id="false" Show_Val="false" Pos="56,56" rotation="0" hflip="-1" vflip="1" label="T_GND22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" />
+
+<item itemtype="Tunnel" CircId="T_AVCC" mainComp="false" Show_id="false" Show_Val="false" Pos="56,72" rotation="0" hflip="-1" vflip="1" label="T_AVCC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="+5V" />
+
+<item itemtype="Node" CircId="Node-1" mainComp="false" Pos="48,72" />
+
+<item itemtype="Fixed Voltage" CircId="+5V_AVCC" mainComp="false" Show_id="true" Show_Val="true" Pos="150,-120" rotation="0" hflip="1" vflip="1" label="+5 V" idLabPos="-30,12" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Tunnel" CircId="T_5V_SRC" mainComp="false" Show_id="false" Show_Val="false" Pos="190,-120" rotation="0" hflip="-1" vflip="1" label="T_5V_SRC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="+5V" />
+
+<item itemtype="Ground" CircId="GND_T" mainComp="false" Show_id="false" Show_Val="false" Pos="166,-80" rotation="0" hflip="1" vflip="1" label="GND_T" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="T_GND_SRC" mainComp="false" Show_id="false" Show_Val="false" Pos="190,-96" rotation="0" hflip="-1" vflip="1" label="T_GND_SRC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" />
+
+<item itemtype="Hd44780" CircId="LCD" mainComp="false" Show_id="true" Show_Val="false" Pos="-340,-60" rotation="0" hflip="1" vflip="1" label="LCD HD44780 16x2" idLabPos="0,-96" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
+
+<item itemtype="Tunnel" CircId="T_L_RS" mainComp="false" Show_id="false" Show_Val="false" Pos="-356,-36" rotation="0" hflip="1" vflip="1" label="T_L_RS" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="RS" />
+
+<item itemtype="Ground" CircId="GND_RW" mainComp="false" Show_id="false" Show_Val="false" Pos="-356,-20" rotation="90" hflip="1" vflip="1" label="GND_RW" idLabPos="-16,8" labelrot="-90" valLabPos="-16,20" valLabRot="-90"  />
+
+<item itemtype="Tunnel" CircId="T_L_E" mainComp="false" Show_id="false" Show_Val="false" Pos="-356,-4" rotation="0" hflip="1" vflip="1" label="T_L_E" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="E" />
+
+<item itemtype="Tunnel" CircId="T_L_D7" mainComp="false" Show_id="false" Show_Val="false" Pos="-220,-36" rotation="0" hflip="-1" vflip="1" label="T_L_D7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D7" />
+
+<item itemtype="Tunnel" CircId="T_L_D6" mainComp="false" Show_id="false" Show_Val="false" Pos="-220,-20" rotation="0" hflip="-1" vflip="1" label="T_L_D6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D6" />
+
+<item itemtype="Tunnel" CircId="T_L_D5" mainComp="false" Show_id="false" Show_Val="false" Pos="-220,-4" rotation="0" hflip="-1" vflip="1" label="T_L_D5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D5" />
+
+<item itemtype="Tunnel" CircId="T_L_D4" mainComp="false" Show_id="false" Show_Val="false" Pos="-220,12" rotation="0" hflip="-1" vflip="1" label="T_L_D4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D4" />
+
+<item itemtype="Tunnel" CircId="T_M_D7" mainComp="false" Show_id="false" Show_Val="false" Pos="56,8" rotation="0" hflip="-1" vflip="1" label="T_M_D7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D7" />
+
+<item itemtype="Tunnel" CircId="T_M_D6" mainComp="false" Show_id="false" Show_Val="false" Pos="56,16" rotation="0" hflip="-1" vflip="1" label="T_M_D6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D6" />
+
+<item itemtype="Tunnel" CircId="T_M_D5" mainComp="false" Show_id="false" Show_Val="false" Pos="56,24" rotation="0" hflip="-1" vflip="1" label="T_M_D5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D5" />
+
+<item itemtype="Tunnel" CircId="T_M_D4" mainComp="false" Show_id="false" Show_Val="false" Pos="56,32" rotation="0" hflip="-1" vflip="1" label="T_M_D4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D4" />
+
+<item itemtype="Tunnel" CircId="T_M_RS" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,48" rotation="0" hflip="1" vflip="1" label="T_M_RS" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="RS" />
+
+<item itemtype="Tunnel" CircId="T_M_E" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,104" rotation="0" hflip="1" vflip="1" label="T_M_E" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="E" />
+
+<item itemtype="Resistor" CircId="R_HB" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="96,176" rotation="90" hflip="1" vflip="1" label="R_HB" idLabPos="-16,-24" labelrot="-90" valLabPos="-4,-8" valLabRot="-90" Resistance="330 Ω" />
+
+<item itemtype="Led" CircId="LED_HB" mainComp="false" Show_id="true" Show_Val="false" Pos="96,224" rotation="90" hflip="1" vflip="1" label="HEARTBEAT PB5" idLabPos="10,-6" labelrot="-90" valLabPos="-16,20" valLabRot="-90" Color="Blue" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="GND_HB" mainComp="false" Show_id="false" Show_Val="false" Pos="96,272" rotation="0" hflip="1" vflip="1" label="GND_HB" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="TextComponent" CircId="Title" mainComp="false" Show_id="false" Show_Val="false" Pos="-360,-170" rotation="0" hflip="1" vflip="1" label="Title" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="11 _px" Fixed_Width="false" Text="Group 7 - B05_LCD_Timer - LCD uptime clock with Timer1" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="+5V_VCC-outnod" endpinid="mega328-1-VCC" pointList="-56,56,-8,56" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="mega328-1-GND1" endpinid="GND_8-Gnd" pointList="-8,64,-40,64" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="mega328-1-GND2" endpinid="T_GND22-pin" pointList="40,56,56,56" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="mega328-1-PORTV0" endpinid="Node-1-0" pointList="40,72,48,72" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="Node-1-1" endpinid="T_AVCC-pin" pointList="48,72,56,72" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="mega328-1-PORTV1" endpinid="Node-1-2" pointList="40,64,48,64,48,72" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="+5V_AVCC-outnod" endpinid="T_5V_SRC-pin" pointList="166,-120,190,-120" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="GND_T-Gnd" endpinid="T_GND_SRC-pin" pointList="166,-96,166,-96,190,-96" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="LCD-PinRS" endpinid="T_L_RS-pin" pointList="-324,-52,-324,-36,-356,-36" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="LCD-PinRW" endpinid="GND_RW-Gnd" pointList="-316,-52,-316,-20,-340,-20" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="LCD-PinEn" endpinid="T_L_E-pin" pointList="-308,-52,-308,-4,-356,-4" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="LCD-dataPin7" endpinid="T_L_D7-pin" pointList="-244,-52,-244,-36,-220,-36" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="LCD-dataPin6" endpinid="T_L_D6-pin" pointList="-252,-52,-252,-20,-220,-20" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="LCD-dataPin5" endpinid="T_L_D5-pin" pointList="-260,-52,-260,-4,-220,-4" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="LCD-dataPin4" endpinid="T_L_D4-pin" pointList="-268,-52,-268,12,-220,12" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="mega328-1-PORTC5" endpinid="T_M_D7-pin" pointList="40,8,56,8" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="mega328-1-PORTC4" endpinid="T_M_D6-pin" pointList="40,16,56,16" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="mega328-1-PORTC3" endpinid="T_M_D5-pin" pointList="40,24,56,24" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="mega328-1-PORTC2" endpinid="T_M_D4-pin" pointList="40,32,56,32" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="mega328-1-PORTD4" endpinid="T_M_RS-pin" pointList="-8,48,-24,48" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="mega328-1-PORTD7" endpinid="T_M_E-pin" pointList="-8,104,-24,104" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="mega328-1-PORTB5" endpinid="R_HB-lPin" pointList="40,80,96,80,96,160" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="R_HB-rPin" endpinid="LED_HB-lPin" pointList="96,192,96,208" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="LED_HB-rPin" endpinid="GND_HB-Gnd" pointList="96,240,96,256" />
+
+</circuit>

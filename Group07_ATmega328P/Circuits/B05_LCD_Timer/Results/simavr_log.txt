@@ -1,0 +1,11 @@
+Loaded 1232 bytes from HEX
+LCD: 37uS is 592 cycles for your AVR
+LCD: 1uS is 16 cycles for your AVR
+  t=0.2s LCD[Uptime 00:00:00 |Ticks 0000000000]
+  [PASS] LCD initialised, uptime 00:00:00
+  t=3.1s LCD[Uptime 00:00:03 |Ticks 0000000300]
+  [PASS] uptime shows 00:00:03 after 3.1 s
+  t=65.1s LCD[Uptime 00:01:05 |Ticks 0000006500]
+  [PASS] uptime shows 00:01:05 after 65.1 s
+  [PASS] 6500 ticks of 10 ms after 65 s
+RESULT B05: 4/4 checks passed

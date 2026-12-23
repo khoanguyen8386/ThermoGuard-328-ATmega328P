@@ -1,0 +1,3 @@
+﻿Test,Input or action,Expected result,Observed result,Verdict,Evidence
+B01-T1,Start the simulation and watch the three status LEDs,"Green 1.0 s → yellow 0.5 s → red 1.0 s, one LED at a time","PB0 high 2 div, PB1 1 div, PB2 2 div at 500 ms/div; never two at once. simavr: 1000 / 500 / 1000 ms",PASS,B01-T1_logic_analyzer.png; simavr_log.txt
+B01-T2,Watch PB5 during all three phases,"Toggles every 250 ms (period 500 ms), never interrupted","PB5 period 1 div = 500 ms in every phase. simavr: 20 toggles, mean interval 250.0 ms",PASS,B01-T1_logic_analyzer.png; simavr_log.txt

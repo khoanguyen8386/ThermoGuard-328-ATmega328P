@@ -1,0 +1,71 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="mega328-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="ATmega328P" idLabPos="0,124" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Auto_Load="true" Program="../Firmware/A01_Temperature.hex" saveEepr="false" Logic_Symbol="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" MainMcu="true" SerialMon="1" />
+
+<item itemtype="Fixed Voltage" CircId="+5V_VCC" mainComp="false" Show_id="true" Show_Val="true" Pos="-72,56" rotation="0" hflip="1" vflip="1" label="+5 V" idLabPos="-30,12" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Ground" CircId="GND_8" mainComp="false" Show_id="false" Show_Val="false" Pos="-40,80" rotation="0" hflip="1" vflip="1" label="GND_8" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="T_GND22" mainComp="false" Show_id="false" Show_Val="false" Pos="56,56" rotation="0" hflip="-1" vflip="1" label="T_GND22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" />
+
+<item itemtype="Tunnel" CircId="T_AVCC" mainComp="false" Show_id="false" Show_Val="false" Pos="56,72" rotation="0" hflip="-1" vflip="1" label="T_AVCC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="+5V" />
+
+<item itemtype="Node" CircId="Node-1" mainComp="false" Pos="48,72" />
+
+<item itemtype="Fixed Voltage" CircId="+5V_AVCC" mainComp="false" Show_id="true" Show_Val="true" Pos="150,-120" rotation="0" hflip="1" vflip="1" label="+5 V" idLabPos="-30,12" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Tunnel" CircId="T_5V_SRC" mainComp="false" Show_id="false" Show_Val="false" Pos="190,-120" rotation="0" hflip="-1" vflip="1" label="T_5V_SRC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="+5V" />
+
+<item itemtype="Ground" CircId="GND_T" mainComp="false" Show_id="false" Show_Val="false" Pos="166,-80" rotation="0" hflip="1" vflip="1" label="GND_T" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="T_GND_SRC" mainComp="false" Show_id="false" Show_Val="false" Pos="190,-96" rotation="0" hflip="-1" vflip="1" label="T_GND_SRC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" />
+
+<item itemtype="Potentiometer" CircId="POT_SET" mainComp="false" Show_id="true" Show_Val="false" Pos="150,24" rotation="0" hflip="1" vflip="1" label="POT 10k (ADC1)" idLabPos="14,-28" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" Value_Ohm="5 kΩ" Slider="false" Scale="1" />
+
+<item itemtype="Rail" CircId="+5V_POT" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="134,-24" rotation="90" hflip="1" vflip="1" label="+5V_POT" idLabPos="-16,-24" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="GND_POT" mainComp="false" Show_id="false" Show_Val="false" Pos="190,24" rotation="270" hflip="1" vflip="1" label="GND_POT" idLabPos="-16,8" labelrot="90" valLabPos="-16,20" valLabRot="90"  />
+
+<item itemtype="Rail" CircId="+5V_NTC" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="240,-40" rotation="90" hflip="1" vflip="1" label="+5V_NTC" idLabPos="-16,-24" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Resistor" CircId="R_FIX" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="240,0" rotation="90" hflip="1" vflip="1" label="R_FIX" idLabPos="-16,-24" labelrot="-90" valLabPos="-4,-8" valLabRot="-90" Resistance="10 kΩ" />
+
+<item itemtype="Node" CircId="Node-2" mainComp="false" Pos="240,48" />
+
+<item itemtype="Thermistor" CircId="NTC" mainComp="false" ShowProp="Temp" Show_id="true" Show_Val="true" Pos="240,80" rotation="90" hflip="1" vflip="1" label="NTC 10k B3455" idLabPos="0,-8" labelrot="-90" valLabPos="-16,-8" valLabRot="-90" Temp="25 ºC" Min_Temp="0 ºC" Max_Temp="100 ºC" Dial_Step="1 ºC" B="3455" R25="10000 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Ground" CircId="GND_NTC" mainComp="false" Show_id="false" Show_Val="false" Pos="240,128" rotation="0" hflip="1" vflip="1" label="GND_NTC" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="TextComponent" CircId="Title" mainComp="false" Show_id="false" Show_Val="false" Pos="-120,-170" rotation="0" hflip="1" vflip="1" label="Title" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Color="#000080" Font_Size="11 _px" Fixed_Width="false" Text="Group 7 - A01_Temperature - AREF pin left open (first attempt)" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="+5V_VCC-outnod" endpinid="mega328-1-VCC" pointList="-56,56,-8,56" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="mega328-1-GND1" endpinid="GND_8-Gnd" pointList="-8,64,-40,64" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="mega328-1-GND2" endpinid="T_GND22-pin" pointList="40,56,56,56" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="mega328-1-PORTV0" endpinid="Node-1-0" pointList="40,72,48,72" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="Node-1-1" endpinid="T_AVCC-pin" pointList="48,72,56,72" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="+5V_AVCC-outnod" endpinid="T_5V_SRC-pin" pointList="166,-120,190,-120" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="GND_T-Gnd" endpinid="T_GND_SRC-pin" pointList="166,-96,166,-96,190,-96" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="mega328-1-PORTC1" endpinid="POT_SET-PinM" pointList="40,40,150,40" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="+5V_POT-outnod" endpinid="POT_SET-PinA" pointList="134,-8,134,24" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="POT_SET-PinB" endpinid="GND_POT-Gnd" pointList="166,24,174,24" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="+5V_NTC-outnod" endpinid="R_FIX-lPin" pointList="240,-24,240,-16" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="R_FIX-rPin" endpinid="Node-2-0" pointList="240,16,240,48" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="Node-2-1" endpinid="NTC-lPin" pointList="240,48,240,64" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="NTC-rPin" endpinid="GND_NTC-Gnd" pointList="240,96,240,112" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="mega328-1-PORTC0" endpinid="Node-2-2" pointList="40,48,240,48" />
+
+</circuit>

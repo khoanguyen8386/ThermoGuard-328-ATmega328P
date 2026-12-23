@@ -1,0 +1,4 @@
+﻿Test,Input or action,Expected result,Observed result,Verdict,Evidence
+B05-T1,Start and pause before 1 s,Uptime 00:00:00 / Ticks 0000000000,Same text,PASS,B05-T1_start.png
+B05-T2,"Resume, run for more than one minute, pause",Ticks = 100 × uptime in seconds,Uptime 00:01:04 / Ticks 0000006400,PASS,B05-T2_after_64s.png
+B05-T3,Read the LCD at 3.1 s and 65.1 s (simavr),00:00:03 / 300 ticks; 00:01:05 / 6500 ticks,00:00:03 / 0000000300; 00:01:05 / 0000006500,PASS,simavr_log.txt

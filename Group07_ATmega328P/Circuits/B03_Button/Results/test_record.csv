@@ -1,0 +1,6 @@
+﻿Test,Input or action,Expected result,Observed result,Verdict,Evidence
+B03-T1,No button pressed: read the three probes,"5 V on PD2, PD3 and PB4 (pull-up, logic 1); status LEDs off",5 V / 5 V / 5 V; status LEDs off,PASS,B03-T1_idle.png
+B03-T2,"Press BTN1 (0.5 s), then press it again","Yellow LED on after the first press, off after the second","On after press 1, off after press 2",PASS,"B03-T2_btn1_first.png, B03-T2_btn1_second.png"
+B03-T3,"Hold BTN2, read its probe, then release","While held: PD3 = 0 V, red LED on. Released: 5 V, red off","Held: 0 V, red on. Released: 5 V, red off",PASS,"B03-T3_btn2_held.png, B03-T3_btn2_released.png"
+B03-T4,Press and release BTN3,Green LED toggles once; the release does not toggle it back,Green on after press and release,PASS,B03-T4_btn3.png
+B03-T5,Watch PB5 for 3 s,Heartbeat toggles about every 0.5 s,simavr: toggle count within the accepted 5–7 in 3 s,PASS,simavr_log.txt

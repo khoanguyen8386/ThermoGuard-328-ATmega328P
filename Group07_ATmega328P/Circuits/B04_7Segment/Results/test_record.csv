@@ -1,0 +1,9 @@
+﻿Test,Input or action,Expected result,Observed result,Verdict,Evidence
+B04-T1,Start the simulation,Display 00,00,PASS,B04-T1_00.png
+B04-T2,Press UP once,01,01,PASS,B04-T2_01.png
+B04-T3,Press UP 11 more times,12 (carry from 09 to 10 on the way),12,PASS,B04-T3_12.png
+B04-T4,Press RESET,00,00,PASS,B04-T4_reset.png
+B04-T5,Press DOWN at 00,99 (wrap-around),99,PASS,B04-T5_99.png
+B04-T6,Measure DIG_TENS and DIG_ONES,"About 5 ms on per digit, 10 ms frame, never both on","2.5 div on, 5 div period at 2 ms/div. simavr: 5.000–5.050 ms on, 10.000–10.050 ms period, 0 overlaps",PASS,B04-T3_12.png; simavr_log.txt
+B04-T7,Hold UP for 1 s (simavr),Counts once,01,PASS,simavr_log.txt (C7)
+B04-T8,UP with contact bounce; 10 ms glitch (simavr),Bouncy press counts once; glitch ignored,02 after the bouncy press; 00 after the glitch,PASS,"simavr_log.txt (C8, C10)"

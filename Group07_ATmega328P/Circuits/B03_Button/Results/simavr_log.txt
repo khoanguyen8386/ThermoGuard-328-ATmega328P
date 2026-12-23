@@ -1,0 +1,10 @@
+Loaded 428 bytes from HEX
+LCD: 37uS is 592 cycles for your AVR
+LCD: 1uS is 16 cycles for your AVR
+  [PASS] BTN1 (INT0, PD2) toggles yellow LED PB1
+  [PASS] second BTN1 press toggles it back
+  [PASS] BTN2 held (polled PD3) -> red LED on
+  [PASS] BTN2 released -> red LED off
+  [PASS] BTN3 (PCINT4, PB4) toggles green LED PB0
+  [PASS] heartbeat PB5 toggles about every 0.5 s
+RESULT B03: 6/6 checks passed

@@ -1,0 +1,6 @@
+﻿Test,Input or action,Expected result,Observed result,Verdict,Evidence
+A02-T1,SPEED at the GND end (10 kΩ),"Duty 0 %, PD6 constantly low, fan stopped",adc=0 duty=0% OCR0A=0; trace flat; fan stopped,PASS,A02-T1_000.png
+A02-T2,SPEED at 25 % (7.5 kΩ),"Duty 25 %, 976.6 Hz",adc=255 duty=25% OCR0A=64; 976.6 Hz. simavr: 25.4 % high,PASS,A02-T2_025.png; simavr_log.txt
+A02-T3,SPEED at 50 % (5 kΩ),"Duty 50 %, 976.6 Hz",adc=511 duty=50% OCR0A=128; 976.6 Hz. simavr: 50.4 % high,PASS,A02-T3_050.png; simavr_log.txt
+A02-T4,SPEED at 75 % (2.5 kΩ),"Duty 75 %, 976.6 Hz",adc=767 duty=75% OCR0A=191; 976.6 Hz. simavr: 75.0 % high,PASS,A02-T4_075.png; simavr_log.txt
+A02-T5,SPEED at the +5 V end (0 kΩ),"Duty 100 %, PD6 high, fan at full speed","adc=1022 duty=100% OCR0A=255; high, with one thin line per period (see note); motor at full speed",PASS,A02-T5_100.png; simavr_log.txt

@@ -1,0 +1,63 @@
+Loaded 6882 bytes from HEX
+LCD: 37uS is 592 cycles for your AVR
+LCD: 1uS is 16 cycles for your AVR
+--- boot log ---
+
+# ThermoGuard-328 v1.0 - Group 7 (ATmega328P @ 16 MHz)
+# reset cause: POWER-ON
+# stored Tmax=--.- C, alarms=0
+time_s,temp_C,set_C,duty_pct,mode,state,adc_ntc,adc_set
+
+----------------
+  [PASS] boot banner on UART
+  T=25 set=30 AUTO             LCD[T: 25.1C S:30.0C|AUTO F:  0% NORM] PORTB=0x01 PD6 duty=  0.0% f=    0.0Hz  UART: time_s,temp_C,set_C,duty_pct,mode,state,adc_ntc,adc_set
+  [PASS] NORMAL state, fan off
+  [PASS] green LED only
+  T=32 (WARN)                  LCD[T: 32.1C S:30.0C|AUTO F: 44% WARN] PORTB=0x22 PD6 duty= 44.1% f=  976.6Hz  UART: 3,32.1,30.0,44,AUTO,WARN,443,511
+  [PASS] WARN state above setpoint
+  [PASS] proportional duty 30+2.0*7 = 44%
+  T=36 (ALARM)                 LCD[T: 36.0C S:30.0C|AUTO F:100% ALRM] PORTB=0x20 PD6 duty=100.0% (registers) f=    0.0Hz  UART: 4,36.0,30.0,100,AUTO,ALRM,407,511
+  [PASS] ALARM state, fan forced to 100%
+  [PASS] alarm event logged on UART
+  [PASS] red LED blinking while unacknowledged
+  ACK pressed                  LCD[T: 36.0C S:30.0C|AUTO F:100% ACK ] PORTB=0x04 PD6 duty=100.0% (registers) f=    0.0Hz  UART: # EVENT ACK
+  [PASS] ACK shown after INT1 button
+  [PASS] ACK event logged
+  T=28 (cooled)                LCD[T: 28.0C S:30.0C|AUTO F:  0% NORM] PORTB=0x21 PD6 duty=  0.0% f=    0.0Hz  UART: 7,28.0,30.0,0,AUTO,NORM,482,511
+  [PASS] alarm cleared after ACK + cool-down
+  [PASS] back to NORMAL, fan off (below hysteresis)
+  T=30.5 rising                LCD[T: 30.5C S:30.0C|AUTO F: 33% WARN] PORTB=0x22 PD6 duty= 33.2% f=  976.6Hz  UART: 8,30.5,30.0,33,AUTO,WARN,458,511
+  [PASS] fan on at setpoint +0.5 -> 33%
+  T=29.5 hysteresis            LCD[T: 29.6C S:30.0C|AUTO F: 30% NORM] PORTB=0x01 PD6 duty= 30.5% f=  976.6Hz  UART: 9,29.6,30.0,30,AUTO,NORM,467,511
+  [PASS] fan still on inside 1.0 C hysteresis (30%)
+  T=28.8 below band            LCD[T: 28.8C S:30.0C|AUTO F:  0% NORM] PORTB=0x01 PD6 duty=  0.0% f=    0.0Hz  UART: 10,28.8,30.0,0,AUTO,NORM,474,511
+  [PASS] fan off below setpoint - 1.0 C
+  MODE -> MANUAL, pot 75%      LCD[T: 28.8C S:30.0C|MAN  F: 75% NORM] PORTB=0x21 PD6 duty= 75.0% f=  976.6Hz  UART: 12,28.8,30.0,75,MAN,NORM,474,767
+  [PASS] MANUAL mode: duty follows pot
+  [PASS] setpoint frozen in MANUAL
+  sensor open                  LCD[SENSOR OPEN     |AUTO F:100% FLT ] PORTB=0x04 PD6 duty=100.0% (registers) f=    0.0Hz  UART: 14,NA,30.0,100,AUTO,FLT,1023,511
+  [PASS] open sensor -> FAULT, OCR0A = 255
+  sensor short                 LCD[SENSOR SHORT    |AUTO F:100% FLT ] PORTB=0x0A PD6 duty=100.0% (registers) f=    0.0Hz  UART: 15,NA,30.0,100,AUTO,FLT,0,511
+  [PASS] short sensor -> FAULT, OCR0A = 255
+  hot->cool, no ACK            LCD[T: 28.0C S:30.0C|AUTO F:  0% ALRM] PORTB=0x2C PD6 duty=  0.0% f=    0.0Hz  UART: 19,28.0,30.0,0,AUTO,ALRM,482,511
+  [PASS] unacknowledged alarm stays latched after cooling
+  'a' command                  LCD[T: 28.0C S:30.0C|AUTO F:  0% NORM] PORTB=0x01 PD6 duty=  0.0% f=    0.0Hz  UART: 20,28.0,30.0,0,AUTO,NORM,482,511
+  [PASS] ACK via serial 'a' clears latched alarm once cool
+  [PASS] 's' prints stats (second alarm counted)
+  [PASS] '?' prints help
+  [PASS] 'm' toggles to MANUAL
+--- after hang test ---
+# HANG TEST: main loop stopped, watchdog reset expected in ~1 s
+
+# ThermoGuard-328 v1.0 - Group 7 (ATmega328P @ 16 MHz)
+# reset cause: WATCHDOG
+# stored Tmax=36.0 C, alarms=2
+time_s,temp_C,set_C,duty_pct,mode,state,adc_ntc,adc_set
+
+-----------------------
+  [PASS] hang test started
+  [PASS] MCU restarted by the watchdog
+  [PASS] Tmax and alarm count survived reset (EEPROM)
+  [PASS] 'c' clears stored stats
+  after WDT reset              LCD[T: 28.0C S:30.0C|AUTO F:  0% NORM] PORTB=0x21 PD6 duty=  0.0% f=    0.0Hz  UART: 2,28.0,30.0,0,AU
+RESULT A03: 28/28 checks passed

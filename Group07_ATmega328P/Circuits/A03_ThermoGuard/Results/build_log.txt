@@ -1,0 +1,7 @@
+avr-gcc (GCC) 7.3.0, avr-libc 2.0.0
+mkdir -p build
+avr-gcc -mmcu=atmega328p -DF_CPU=16000000UL -Og -g2 -Wall -Wextra -std=gnu99 -funsigned-char -funsigned-bitfields -ffunction-sections -fdata-sections -fpack-struct -fshort-enums main.c -o build/A03_ThermoGuard.elf -mmcu=atmega328p -Wl,--gc-sections -Wl,--start-group -lm -Wl,--end-group
+avr-objcopy -O ihex -R .eeprom -R .fuse -R .lock -R .signature -R .user_signatures build/A03_ThermoGuard.elf build/A03_ThermoGuard.hex
+avr-size build/A03_ThermoGuard.elf
+   text	   data	    bss	    dec	    hex	filename
+   6314	    568	     34	   6916	   1b04	build/A03_ThermoGuard.elf

@@ -1,0 +1,4 @@
+﻿Test,Input or action,Expected result,Observed result,Verdict,Evidence
+B02-T1,Start the simulation,Same sequence as B01: 1.0 s / 0.5 s / 1.0 s,2 / 1 / 2 div at 500 ms/div. simavr: 1000 / 500 / 1000 ms,PASS,B02-T1_logic_analyzer.png; simavr_log.txt
+B02-T2,Watch PB5,Toggles every 250 ms,Period 1 div = 500 ms. simavr: mean interval 250.0 ms,PASS,B02-T1_logic_analyzer.png; simavr_log.txt
+B02-T3,Compare the build reports of B01 and B02,Assembly version is smaller,C: 236 bytes; assembly: 88 bytes (44 words),PASS,build_log.txt (B01 and B02)

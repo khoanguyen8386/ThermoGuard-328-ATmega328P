@@ -1,0 +1,209 @@
+<circuit version="1.1.0" rev="1912+dfsg-4build2" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Resistor" CircId="R_B2" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-212,104" rotation="0" hflip="1" vflip="1" label="R_B2" idLabPos="-16,-24" labelrot="0" valLabPos="-12,-20" valLabRot="0" Resistance="470 Ω" />
+
+<item itemtype="Tunnel" CircId="TLA_2" mainComp="false" Show_id="false" Show_Val="false" Pos="136,228" rotation="0" hflip="1" vflip="1" label="TLA_2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_a" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="T_GND1" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,64" rotation="0" hflip="1" vflip="1" label="T_GND1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" IsBus="false" />
+
+<item itemtype="Push" CircId="BTN_RESET" mainComp="false" Show_id="true" Show_Val="false" Pos="136,-8" rotation="0" hflip="1" vflip="1" label="RESET  PC2 / A2" idLabPos="-24,-26" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1 _Poles" />
+
+<item itemtype="Tunnel" CircId="TLA_0" mainComp="false" Show_id="false" Show_Val="false" Pos="136,196" rotation="0" hflip="1" vflip="1" label="TLA_0" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="DIG_TENS" IsBus="false" />
+
+<item itemtype="TextComponent" CircId="N_RSEG" mainComp="false" Show_id="false" Show_Val="false" Pos="-376,-4" rotation="0" hflip="1" vflip="1" label="N_RSEG" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _Pixels" Border="0 _Pixels" Color="#ffffff" Opacity="0" Font="Helvetica [Cronyx]" Font_Size="9 _Pixels" Font_Color="#7a0000" Fixed_Width="false" Text="7 x 220 Ω" />
+
+<item itemtype="Tunnel" CircId="TM_g" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,112" rotation="0" hflip="1" vflip="1" label="TM_g" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_g" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TM_c" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,48" rotation="0" hflip="1" vflip="1" label="TM_c" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_c" IsBus="false" />
+
+<item itemtype="LAnalizer" CircId="LA-1" mainComp="false" Show_id="true" Show_Val="false" Pos="240,260" rotation="0" hflip="1" vflip="1" label="Logic Analyzer" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _Pixels" Basic_Y="135 _Pixels" BufferSize="100000 Samples" InputAdmit="0.1 µ℧" TimDiv="2000000000" TimPos="0" VolDiv="0.15" Tunnels=",,,,,,,," Trigger="0" TimeStep="1000 _ps" AutoExport="false" TresholdR="2.5 V" Bus="false,false,false,false,false,false,false,false," TresholdF="2.5 V" />
+
+<item itemtype="BJT" CircId="Q2" mainComp="false" Show_id="true" Show_Val="false" Pos="-252,104" rotation="0" hflip="-1" vflip="1" label="Q2" idLabPos="-26,10" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="Ground" CircId="GND_Q1" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,144" rotation="0" hflip="1" vflip="1" label="GND_Q1" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Resistor" CircId="R_B1" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-340,104" rotation="0" hflip="1" vflip="1" label="R_B1" idLabPos="-16,-24" labelrot="0" valLabPos="-12,-20" valLabRot="0" Resistance="470 Ω" />
+
+<item itemtype="Tunnel" CircId="TM_D1" mainComp="false" Show_id="false" Show_Val="false" Pos="56,112" rotation="0" hflip="-1" vflip="1" label="TM_D1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="DIG_TENS" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TD_D2" mainComp="false" Show_id="false" Show_Val="false" Pos="-180,104" rotation="0" hflip="-1" vflip="1" label="TD_D2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="DIG_ONES" IsBus="false" />
+
+<item itemtype="Resistor" CircId="R_d" mainComp="false" Show_id="false" Show_Val="false" Pos="-356,40" rotation="0" hflip="1" vflip="1" label="R_d" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Push" CircId="BTN_UP" mainComp="false" Show_id="true" Show_Val="false" Pos="136,88" rotation="0" hflip="1" vflip="1" label="UP  PC0 / A0" idLabPos="-24,-26" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1 _Poles" />
+
+<item itemtype="Tunnel" CircId="TD_D1" mainComp="false" Show_id="false" Show_Val="false" Pos="-372,104" rotation="0" hflip="1" vflip="1" label="TD_D1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="DIG_TENS" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="T_5V_SRC" mainComp="false" Show_id="false" Show_Val="false" Pos="192,-96" rotation="0" hflip="-1" vflip="1" label="T_5V_SRC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="+5V" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TG_BTN_RESET" mainComp="false" Show_id="false" Show_Val="false" Pos="168,-8" rotation="0" hflip="-1" vflip="1" label="TG_BTN_RESET" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TM_D2" mainComp="false" Show_id="false" Show_Val="false" Pos="56,104" rotation="0" hflip="-1" vflip="1" label="TM_D2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="DIG_ONES" IsBus="false" />
+
+<item itemtype="Seven Segment" CircId="DISP" mainComp="false" Show_id="true" Show_Val="false" Pos="-300,40" rotation="0" hflip="1" vflip="1" label="DISP (CC)" idLabPos="-10,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" NumDisplays="2 _7seg" Vertical_Pins="false" CommonCathode="true" Threshold="2.4 V" MaxCurrent="10 mA" Resistance="1 Ω" />
+
+<item itemtype="Resistor" CircId="R_a" mainComp="false" Show_id="false" Show_Val="false" Pos="-356,16" rotation="0" hflip="1" vflip="1" label="R_a" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="TextComponent" CircId="N_BTN" mainComp="false" Show_id="false" Show_Val="false" Pos="112,112" rotation="0" hflip="1" vflip="1" label="N_BTN" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _Pixels" Border="0 _Pixels" Color="#ffffff" Opacity="0" Font="Helvetica [Cronyx]" Font_Size="9 _Pixels" Font_Color="#7a0000" Fixed_Width="false" Text="press ~0.5 s" />
+
+<item itemtype="Ground" CircId="GND_Q2" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,144" rotation="0" hflip="1" vflip="1" label="GND_Q2" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="TextComponent" CircId="Title" mainComp="false" Show_id="false" Show_Val="false" Pos="-420,-170" rotation="0" hflip="1" vflip="1" label="Title" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="5 _Pixels" Border="1 _Pixels" Color="#ffffdc" Opacity="1" Font="Helvetica [Cronyx]" Font_Size="11 _Pixels" Font_Color="#000080" Fixed_Width="false" Text="Group 7 - B04_7Segment - two-digit counter 00-99" />
+
+<item itemtype="Tunnel" CircId="TD_e" mainComp="false" Show_id="false" Show_Val="false" Pos="-388,48" rotation="0" hflip="1" vflip="1" label="TD_e" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_e" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="T_GND_SRC" mainComp="false" Show_id="false" Show_Val="false" Pos="192,-72" rotation="0" hflip="-1" vflip="1" label="T_GND_SRC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" IsBus="false" />
+
+<item itemtype="Resistor" CircId="R_c" mainComp="false" Show_id="false" Show_Val="false" Pos="-356,32" rotation="0" hflip="1" vflip="1" label="R_c" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Tunnel" CircId="T_AVCC" mainComp="false" Show_id="false" Show_Val="false" Pos="56,72" rotation="0" hflip="-1" vflip="1" label="T_AVCC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="+5V" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TLA_1" mainComp="false" Show_id="false" Show_Val="false" Pos="136,212" rotation="0" hflip="1" vflip="1" label="TLA_1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="DIG_ONES" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TD_c" mainComp="false" Show_id="false" Show_Val="false" Pos="-388,32" rotation="0" hflip="1" vflip="1" label="TD_c" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_c" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TG_BTN_UP" mainComp="false" Show_id="false" Show_Val="false" Pos="168,88" rotation="0" hflip="-1" vflip="1" label="TG_BTN_UP" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" IsBus="false" />
+
+<item itemtype="Ground" CircId="GND_SRC" mainComp="false" Show_id="false" Show_Val="false" Pos="168,-48" rotation="0" hflip="1" vflip="1" label="GND_SRC" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Tunnel" CircId="TM_e" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,96" rotation="0" hflip="1" vflip="1" label="TM_e" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_e" IsBus="false" />
+
+<item itemtype="BJT" CircId="Q1" mainComp="false" Show_id="true" Show_Val="false" Pos="-300,104" rotation="0" hflip="1" vflip="1" label="Q1" idLabPos="-26,10" labelrot="0" valLabPos="-16,20" valLabRot="0" PNP="false" Gain="100" Vcrit="0.670736 V" />
+
+<item itemtype="Tunnel" CircId="TLA_3" mainComp="false" Show_id="false" Show_Val="false" Pos="136,244" rotation="0" hflip="1" vflip="1" label="TLA_3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_g" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TM_b" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,40" rotation="0" hflip="1" vflip="1" label="TM_b" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_b" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TD_d" mainComp="false" Show_id="false" Show_Val="false" Pos="-388,40" rotation="0" hflip="1" vflip="1" label="TD_d" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_d" IsBus="false" />
+
+<item itemtype="Resistor" CircId="R_f" mainComp="false" Show_id="false" Show_Val="false" Pos="-356,56" rotation="0" hflip="1" vflip="1" label="R_f" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="MCU" CircId="mega328-1" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="ATmega328P" idLabPos="0,124" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Program="../Firmware/B04_7Segment.hex" Auto_Load="true" saveEepr="false" Logic_Symbol="false" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" SerialMon="-1" />
+
+<item itemtype="Resistor" CircId="R_b" mainComp="false" Show_id="false" Show_Val="false" Pos="-356,24" rotation="0" hflip="1" vflip="1" label="R_b" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Tunnel" CircId="TD_g" mainComp="false" Show_id="false" Show_Val="false" Pos="-388,64" rotation="0" hflip="1" vflip="1" label="TD_g" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_g" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="T_VCC" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,56" rotation="0" hflip="1" vflip="1" label="T_VCC" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="+5V" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TD_b" mainComp="false" Show_id="false" Show_Val="false" Pos="-388,24" rotation="0" hflip="1" vflip="1" label="TD_b" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_b" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="T_GND2" mainComp="false" Show_id="false" Show_Val="false" Pos="56,56" rotation="0" hflip="-1" vflip="1" label="T_GND2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TM_d" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,88" rotation="0" hflip="1" vflip="1" label="TM_d" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_d" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TG_BTN_DOWN" mainComp="false" Show_id="false" Show_Val="false" Pos="168,40" rotation="0" hflip="-1" vflip="1" label="TG_BTN_DOWN" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="GND" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="TM_a" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,32" rotation="0" hflip="1" vflip="1" label="TM_a" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_a" IsBus="false" />
+
+<item itemtype="Resistor" CircId="R_e" mainComp="false" Show_id="false" Show_Val="false" Pos="-356,48" rotation="0" hflip="1" vflip="1" label="R_e" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Tunnel" CircId="TD_a" mainComp="false" Show_id="false" Show_Val="false" Pos="-388,16" rotation="0" hflip="1" vflip="1" label="TD_a" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_a" IsBus="false" />
+
+<item itemtype="Resistor" CircId="R_g" mainComp="false" Show_id="false" Show_Val="false" Pos="-356,64" rotation="0" hflip="1" vflip="1" label="R_g" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Tunnel" CircId="TM_f" mainComp="false" Show_id="false" Show_Val="false" Pos="-24,104" rotation="0" hflip="1" vflip="1" label="TM_f" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_f" IsBus="false" />
+
+<item itemtype="Push" CircId="BTN_DOWN" mainComp="false" Show_id="true" Show_Val="false" Pos="136,40" rotation="0" hflip="1" vflip="1" label="DOWN  PC1 / A1" idLabPos="-24,-26" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1 _Poles" />
+
+<item itemtype="Fixed Voltage" CircId="SRC_5V" mainComp="false" Show_id="true" Show_Val="true" Pos="152,-96" rotation="0" hflip="1" vflip="1" label="+5 V" idLabPos="-30,12" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Tunnel" CircId="TD_f" mainComp="false" Show_id="false" Show_Val="false" Pos="-388,56" rotation="0" hflip="1" vflip="1" label="TD_f" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="seg_f" IsBus="false" />
+
+<item itemtype="TextComponent" CircId="N_Q" mainComp="false" Show_id="false" Show_Val="false" Pos="-410,148" rotation="0" hflip="1" vflip="1" label="N_Q" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="2 _Pixels" Border="0 _Pixels" Color="#ffffff" Opacity="0" Font="Helvetica [Cronyx]" Font_Size="9 _Pixels" Font_Color="#7a0000" Fixed_Width="false" Text="Q1 &#x3D tens digit, Q2 &#x3D ones digit: NPN (S8050)" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="mega328-1-PORTB2" endpinid="TM_D2-pin" pointList="40,104,56,104" />
+
+<item itemtype="Connector" uid="Connector-44" startpinid="TLA_0-pin" endpinid="LA-1-Pin0" pointList="136,196,152,196" />
+
+<item itemtype="Connector" uid="Connector-38" startpinid="mega328-1-PORTC2" endpinid="BTN_RESET-pinP0" pointList="40,32,64,32,64,-8,120,-8" />
+
+<item itemtype="Connector" uid="Connector-40" startpinid="mega328-1-PORTC1" endpinid="BTN_DOWN-pinP0" pointList="40,40,120,40" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="TD_c-pin" endpinid="R_c-lPin" pointList="-388,32,-372,32" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="mega328-1-PORTD5" endpinid="TM_d-pin" pointList="-8,88,-24,88" />
+
+<item itemtype="Connector" uid="Connector-30" startpinid="DISP-pin_commona" endpinid="Q1-collector" pointList="-292,72,-292,88" />
+
+<item itemtype="Connector" uid="Connector-45" startpinid="TLA_1-pin" endpinid="LA-1-Pin1" pointList="136,212,152,212" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="mega328-1-PORTB1" endpinid="TM_D1-pin" pointList="40,112,56,112" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="R_e-rPin" endpinid="DISP-pin_e" pointList="-340,48,-324,48" />
+
+<item itemtype="Connector" uid="Connector-31" startpinid="Q1-emiter" endpinid="GND_Q1-Gnd" pointList="-292,120,-292,128" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="TD_f-pin" endpinid="R_f-lPin" pointList="-388,56,-372,56" />
+
+<item itemtype="Connector" uid="Connector-41" startpinid="BTN_DOWN-switch0pinN" endpinid="TG_BTN_DOWN-pin" pointList="152,40,168,40" />
+
+<item itemtype="Connector" uid="Connector-33" startpinid="TD_D1-pin" endpinid="R_B1-lPin" pointList="-372,104,-356,104" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="mega328-1-PORTD4" endpinid="TM_c-pin" pointList="-8,48,-24,48" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="mega328-1-PORTV0" endpinid="T_AVCC-pin" pointList="40,72,56,72" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="mega328-1-PORTD7" endpinid="TM_f-pin" pointList="-8,104,-24,104" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="mega328-1-GND1" endpinid="T_GND1-pin" pointList="-8,64,-24,64" />
+
+<item itemtype="Connector" uid="Connector-32" startpinid="R_B1-rPin" endpinid="Q1-base" pointList="-324,104,-316,104" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="TD_b-pin" endpinid="R_b-lPin" pointList="-388,24,-372,24" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="mega328-1-PORTB0" endpinid="TM_g-pin" pointList="-8,112,-24,112" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="TD_e-pin" endpinid="R_e-lPin" pointList="-388,48,-372,48" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="R_c-rPin" endpinid="DISP-pin_c" pointList="-340,32,-324,32" />
+
+<item itemtype="Connector" uid="Connector-42" startpinid="mega328-1-PORTC0" endpinid="BTN_UP-pinP0" pointList="40,48,104,48,104,88,120,88" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="GND_SRC-Gnd" endpinid="T_GND_SRC-pin" pointList="168,-64,168,-72,192,-72" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="R_g-rPin" endpinid="DISP-pin_g" pointList="-340,64,-324,64" />
+
+<item itemtype="Connector" uid="Connector-35" startpinid="Q2-emiter" endpinid="GND_Q2-Gnd" pointList="-260,120,-260,128" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="R_d-rPin" endpinid="DISP-pin_d" pointList="-340,40,-324,40" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="mega328-1-VCC" endpinid="T_VCC-pin" pointList="-8,56,-24,56" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="mega328-1-PORTD6" endpinid="TM_e-pin" pointList="-8,96,-24,96" />
+
+<item itemtype="Connector" uid="Connector-46" startpinid="TLA_2-pin" endpinid="LA-1-Pin2" pointList="136,228,152,228" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="mega328-1-GND2" endpinid="T_GND2-pin" pointList="40,56,56,56" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="mega328-1-PORTD3" endpinid="TM_b-pin" pointList="-8,40,-24,40" />
+
+<item itemtype="Connector" uid="Connector-39" startpinid="BTN_RESET-switch0pinN" endpinid="TG_BTN_RESET-pin" pointList="152,-8,168,-8" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="R_a-rPin" endpinid="DISP-pin_a" pointList="-340,16,-324,16" />
+
+<item itemtype="Connector" uid="Connector-29" startpinid="TD_g-pin" endpinid="R_g-lPin" pointList="-388,64,-372,64" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="SRC_5V-outnod" endpinid="T_5V_SRC-pin" pointList="168,-96,192,-96" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="TD_d-pin" endpinid="R_d-lPin" pointList="-388,40,-372,40" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="R_f-rPin" endpinid="DISP-pin_f" pointList="-340,56,-324,56" />
+
+<item itemtype="Connector" uid="Connector-34" startpinid="DISP-pin_commonb" endpinid="Q2-collector" pointList="-260,72,-260,88" />
+
+<item itemtype="Connector" uid="Connector-47" startpinid="TLA_3-pin" endpinid="LA-1-Pin3" pointList="136,244,152,244" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="mega328-1-PORTD2" endpinid="TM_a-pin" pointList="-8,32,-24,32" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="TD_a-pin" endpinid="R_a-lPin" pointList="-388,16,-372,16" />
+
+<item itemtype="Connector" uid="Connector-43" startpinid="BTN_UP-switch0pinN" endpinid="TG_BTN_UP-pin" pointList="152,88,168,88" />
+
+<item itemtype="Connector" uid="Connector-36" startpinid="Q2-base" endpinid="R_B2-lPin" pointList="-236,104,-228,104" />
+
+<item itemtype="Connector" uid="Connector-37" startpinid="R_B2-rPin" endpinid="TD_D2-pin" pointList="-196,104,-180,104" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="R_b-rPin" endpinid="DISP-pin_b" pointList="-340,24,-324,24" />
+
+</circuit>
